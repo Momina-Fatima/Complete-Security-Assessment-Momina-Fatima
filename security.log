@@ -1,0 +1,151 @@
+{"level":"info","message":"Application started on http://localhost:8080"}
+{"level":"info","message":"Application started on http://localhost:8080"}
+{"level":"info","message":"Application started on http://localhost:8080"}
+{"level":"info","message":"Application started on http://localhost:8080"}
+{"level":"info","message":"Application started on http://localhost:8080"}
+{"level":"info","message":"Application started on http://localhost:8080"}
+{"level":"info","message":"Application started on http://localhost:8080"}
+{"level":"info","message":"Application started on http://localhost:8080"}
+{"level":"info","message":"Application started on http://localhost:8080"}
+{"level":"info","message":"Application started on http://localhost:8080"}
+{"level":"info","message":"Application started on http://localhost:8080"}
+{"level":"info","message":"Application started on http://localhost:8080"}
+{"level":"info","message":"Application started on http://localhost:8080"}
+{"level":"info","message":"Application started on http://localhost:8080"}
+{"level":"info","message":"Application started on http://localhost:3000"}
+{"level":"info","message":"Application started on http://localhost:3000"}
+{"level":"info","message":"Application started on http://localhost:3000"}
+{"level":"info","message":"Application started on http://localhost:3000"}
+{"level":"info","message":"Application started on http://localhost:3000"}
+{"level":"info","message":"Application started on http://localhost:3000"}
+{"level":"info","message":"Application started on http://localhost:3000"}
+{"level":"info","message":"Application started on http://localhost:3000"}
+{"level":"info","message":"Application started on http://localhost:3000"}
+{"level":"info","message":"Application started on http://localhost:3000"}
+{"level":"info","message":"Application started on http://localhost:3000"}
+{"level":"info","message":"Application started on http://localhost:3000"}
+{"level":"info","message":"Application started on http://localhost:3000"}
+{"level":"info","message":"Application started on http://localhost:3000"}
+{"level":"info","message":"Application started on http://localhost:3000"}
+{"level":"info","message":"🚀 Application started on http://localhost:3000","timestamp":"2026-01-06T10:00:09.713Z"}
+{"level":"info","message":"🔒 Security features enabled:","timestamp":"2026-01-06T10:00:09.718Z"}
+{"level":"info","message":"   - Rate limiting: Active","timestamp":"2026-01-06T10:00:09.718Z"}
+{"level":"info","message":"   - CORS: Configured","timestamp":"2026-01-06T10:00:09.719Z"}
+{"level":"info","message":"   - Helmet: Enhanced CSP + HSTS","timestamp":"2026-01-06T10:00:09.719Z"}
+{"level":"info","message":"   - Login protection: 5 attempts per 15 min","timestamp":"2026-01-06T10:00:09.720Z"}
+{"level":"warn","message":{"event":"RATE_LIMIT_EXCEEDED","ip":"::1","path":"/dashboard"},"timestamp":"2026-01-06T10:00:27.120Z"}
+{"level":"warn","message":{"event":"RATE_LIMIT_EXCEEDED","ip":"::1","path":"/dashboard"},"timestamp":"2026-01-06T10:00:27.122Z"}
+{"level":"warn","message":{"event":"RATE_LIMIT_EXCEEDED","ip":"::1","path":"/dashboard"},"timestamp":"2026-01-06T10:00:27.123Z"}
+{"level":"warn","message":{"event":"RATE_LIMIT_EXCEEDED","ip":"::1","path":"/dashboard"},"timestamp":"2026-01-06T10:00:27.125Z"}
+{"level":"warn","message":{"event":"RATE_LIMIT_EXCEEDED","ip":"::1","path":"/dashboard"},"timestamp":"2026-01-06T10:00:27.127Z"}
+{"level":"warn","message":{"event":"RATE_LIMIT_EXCEEDED","ip":"::1","path":"/dashboard"},"timestamp":"2026-01-06T10:00:27.129Z"}
+{"level":"warn","message":{"event":"RATE_LIMIT_EXCEEDED","ip":"::1","path":"/dashboard"},"timestamp":"2026-01-06T10:00:27.131Z"}
+{"level":"warn","message":{"event":"RATE_LIMIT_EXCEEDED","ip":"::1","path":"/dashboard"},"timestamp":"2026-01-06T10:00:27.132Z"}
+{"level":"warn","message":{"event":"RATE_LIMIT_EXCEEDED","ip":"::1","path":"/dashboard"},"timestamp":"2026-01-06T10:00:27.134Z"}
+{"level":"warn","message":{"event":"RATE_LIMIT_EXCEEDED","ip":"::1","path":"/dashboard"},"timestamp":"2026-01-06T10:00:27.135Z"}
+{"level":"warn","message":{"event":"RATE_LIMIT_EXCEEDED","ip":"::1","path":"/auth/login"},"timestamp":"2026-01-06T10:00:27.139Z"}
+{"level":"warn","message":{"event":"RATE_LIMIT_EXCEEDED","ip":"::1","path":"/auth/login"},"timestamp":"2026-01-06T10:00:27.141Z"}
+{"level":"warn","message":{"event":"RATE_LIMIT_EXCEEDED","ip":"::1","path":"/auth/login"},"timestamp":"2026-01-06T10:00:27.143Z"}
+{"level":"warn","message":{"event":"RATE_LIMIT_EXCEEDED","ip":"::1","path":"/auth/login"},"timestamp":"2026-01-06T10:00:27.145Z"}
+{"level":"warn","message":{"event":"RATE_LIMIT_EXCEEDED","ip":"::1","path":"/auth/login"},"timestamp":"2026-01-06T10:00:27.146Z"}
+{"level":"warn","message":{"event":"RATE_LIMIT_EXCEEDED","ip":"::1","path":"/auth/login"},"timestamp":"2026-01-06T10:00:27.148Z"}
+{"level":"warn","message":{"event":"RATE_LIMIT_EXCEEDED","ip":"::1","path":"/auth/login"},"timestamp":"2026-01-06T10:00:27.150Z"}
+{"level":"warn","message":{"event":"RATE_LIMIT_EXCEEDED","ip":"::1","path":"/auth/login"},"timestamp":"2026-01-06T10:00:27.153Z"}
+{"level":"warn","message":{"event":"RATE_LIMIT_EXCEEDED","ip":"::1","path":"/auth/login"},"timestamp":"2026-01-06T10:00:27.155Z"}
+{"level":"warn","message":{"event":"RATE_LIMIT_EXCEEDED","ip":"::1","path":"/auth/login"},"timestamp":"2026-01-06T10:00:27.156Z"}
+{"level":"warn","message":{"event":"RATE_LIMIT_EXCEEDED","ip":"::1","path":"/auth/login"},"timestamp":"2026-01-06T10:00:27.590Z"}
+{"level":"warn","message":{"event":"RATE_LIMIT_EXCEEDED","ip":"::1","path":"/auth/login"},"timestamp":"2026-01-06T10:00:27.814Z"}
+{"level":"warn","message":{"event":"RATE_LIMIT_EXCEEDED","ip":"::1","path":"/auth/login"},"timestamp":"2026-01-06T10:00:28.030Z"}
+{"level":"warn","message":{"event":"RATE_LIMIT_EXCEEDED","ip":"::1","path":"/auth/login"},"timestamp":"2026-01-06T10:00:28.246Z"}
+{"level":"warn","message":{"event":"RATE_LIMIT_EXCEEDED","ip":"::1","path":"/auth/login"},"timestamp":"2026-01-06T10:00:28.463Z"}
+{"level":"warn","message":{"event":"RATE_LIMIT_EXCEEDED","ip":"::1","path":"/auth/login"},"timestamp":"2026-01-06T10:00:28.683Z"}
+{"level":"warn","message":{"event":"RATE_LIMIT_EXCEEDED","ip":"::1","path":"/auth/login"},"timestamp":"2026-01-06T10:00:28.914Z"}
+{"level":"warn","message":{"event":"RATE_LIMIT_EXCEEDED","ip":"::1","path":"/auth/login"},"timestamp":"2026-01-06T10:00:29.131Z"}
+{"level":"warn","message":{"event":"RATE_LIMIT_EXCEEDED","ip":"::1","path":"/auth/login"},"timestamp":"2026-01-06T10:00:29.347Z"}
+{"level":"warn","message":{"event":"RATE_LIMIT_EXCEEDED","ip":"::1","path":"/auth/login"},"timestamp":"2026-01-06T10:00:29.564Z"}
+{"level":"warn","message":{"event":"RATE_LIMIT_EXCEEDED","ip":"::1","path":"/auth/login"},"timestamp":"2026-01-06T10:00:29.783Z"}
+{"level":"warn","message":{"event":"RATE_LIMIT_EXCEEDED","ip":"::1","path":"/"},"timestamp":"2026-01-06T10:00:30.239Z"}
+{"level":"info","message":"🚀 Application started on http://localhost:3000","timestamp":"2026-01-06T10:29:51.500Z"}
+{"level":"info","message":"🔒 Security features enabled:","timestamp":"2026-01-06T10:29:51.502Z"}
+{"level":"info","message":"   - Rate limiting: Active","timestamp":"2026-01-06T10:29:51.502Z"}
+{"level":"info","message":"   - CORS: Configured","timestamp":"2026-01-06T10:29:51.503Z"}
+{"level":"info","message":"   - Helmet: Enhanced CSP + HSTS","timestamp":"2026-01-06T10:29:51.503Z"}
+{"level":"info","message":"   - Login protection: 5 attempts per 15 min","timestamp":"2026-01-06T10:29:51.503Z"}
+{"level":"info","message":"🚀 Application started on http://localhost:3000","timestamp":"2026-01-06T10:35:44.753Z"}
+{"level":"info","message":"🔒 Security features enabled:","timestamp":"2026-01-06T10:35:44.755Z"}
+{"level":"info","message":"   - Rate limiting: Active","timestamp":"2026-01-06T10:35:44.756Z"}
+{"level":"info","message":"   - CORS: Configured","timestamp":"2026-01-06T10:35:44.756Z"}
+{"level":"info","message":"   - Helmet: Enhanced CSP + HSTS","timestamp":"2026-01-06T10:35:44.756Z"}
+{"level":"info","message":"   - Login protection: 5 attempts per 15 min","timestamp":"2026-01-06T10:35:44.757Z"}
+{"level":"info","message":"🚀 Application started on http://localhost:3000","timestamp":"2026-01-06T10:37:11.258Z"}
+{"level":"info","message":"🔒 Security features enabled:","timestamp":"2026-01-06T10:37:11.260Z"}
+{"level":"info","message":"   - Rate limiting: Active","timestamp":"2026-01-06T10:37:11.261Z"}
+{"level":"info","message":"   - CORS: Configured","timestamp":"2026-01-06T10:37:11.261Z"}
+{"level":"info","message":"   - Helmet: Enhanced CSP + HSTS","timestamp":"2026-01-06T10:37:11.261Z"}
+{"level":"info","message":"   - Login protection: 5 attempts per 15 min","timestamp":"2026-01-06T10:37:11.261Z"}
+{"level":"info","message":"🚀 Application started on http://localhost:3000","timestamp":"2026-01-06T10:42:52.376Z"}
+{"level":"info","message":"🔒 Security features enabled:","timestamp":"2026-01-06T10:42:52.378Z"}
+{"level":"info","message":"   - Rate limiting: Active","timestamp":"2026-01-06T10:42:52.378Z"}
+{"level":"info","message":"   - CORS: Configured","timestamp":"2026-01-06T10:42:52.379Z"}
+{"level":"info","message":"   - Helmet: Enhanced CSP + HSTS","timestamp":"2026-01-06T10:42:52.379Z"}
+{"level":"info","message":"   - Login protection: 5 attempts per 15 min","timestamp":"2026-01-06T10:42:52.380Z"}
+{"level":"warn","message":{"email":"demo@demo.com","event":"LOGIN_RATE_LIMIT_EXCEEDED","ip":"::ffff:127.0.0.1"},"timestamp":"2026-01-06T10:43:56.994Z"}
+{"level":"warn","message":{"email":"demo@demo.com","event":"LOGIN_RATE_LIMIT_EXCEEDED","ip":"::ffff:127.0.0.1"},"timestamp":"2026-01-06T10:44:04.746Z"}
+{"level":"warn","message":{"email":"test@example.com","event":"LOGIN_RATE_LIMIT_EXCEEDED","ip":"::ffff:127.0.0.1"},"timestamp":"2026-01-06T10:44:15.443Z"}
+{"level":"warn","message":{"email":"test@example.com","event":"LOGIN_RATE_LIMIT_EXCEEDED","ip":"::ffff:127.0.0.1"},"timestamp":"2026-01-06T10:44:19.769Z"}
+{"level":"warn","message":{"event":"RATE_LIMIT_EXCEEDED","ip":"::1","path":"/dashboard"},"timestamp":"2026-01-06T10:47:16.610Z"}
+{"level":"warn","message":{"event":"RATE_LIMIT_EXCEEDED","ip":"::1","path":"/dashboard"},"timestamp":"2026-01-06T10:47:16.612Z"}
+{"level":"warn","message":{"event":"RATE_LIMIT_EXCEEDED","ip":"::1","path":"/dashboard"},"timestamp":"2026-01-06T10:47:16.614Z"}
+{"level":"warn","message":{"event":"RATE_LIMIT_EXCEEDED","ip":"::1","path":"/dashboard"},"timestamp":"2026-01-06T10:47:16.615Z"}
+{"level":"warn","message":{"event":"RATE_LIMIT_EXCEEDED","ip":"::1","path":"/dashboard"},"timestamp":"2026-01-06T10:47:16.617Z"}
+{"level":"warn","message":{"event":"RATE_LIMIT_EXCEEDED","ip":"::1","path":"/dashboard"},"timestamp":"2026-01-06T10:47:16.619Z"}
+{"level":"warn","message":{"event":"RATE_LIMIT_EXCEEDED","ip":"::1","path":"/dashboard"},"timestamp":"2026-01-06T10:47:16.620Z"}
+{"level":"warn","message":{"event":"RATE_LIMIT_EXCEEDED","ip":"::1","path":"/dashboard"},"timestamp":"2026-01-06T10:47:16.621Z"}
+{"level":"warn","message":{"event":"RATE_LIMIT_EXCEEDED","ip":"::1","path":"/dashboard"},"timestamp":"2026-01-06T10:47:16.623Z"}
+{"level":"warn","message":{"event":"RATE_LIMIT_EXCEEDED","ip":"::1","path":"/dashboard"},"timestamp":"2026-01-06T10:47:16.624Z"}
+{"level":"warn","message":{"event":"RATE_LIMIT_EXCEEDED","ip":"::1","path":"/dashboard"},"timestamp":"2026-01-06T10:47:16.625Z"}
+{"level":"warn","message":{"event":"RATE_LIMIT_EXCEEDED","ip":"::1","path":"/dashboard"},"timestamp":"2026-01-06T10:47:16.627Z"}
+{"level":"warn","message":{"event":"RATE_LIMIT_EXCEEDED","ip":"::1","path":"/dashboard"},"timestamp":"2026-01-06T10:47:16.628Z"}
+{"level":"warn","message":{"event":"RATE_LIMIT_EXCEEDED","ip":"::1","path":"/dashboard"},"timestamp":"2026-01-06T10:47:16.630Z"}
+{"level":"warn","message":{"event":"RATE_LIMIT_EXCEEDED","ip":"::1","path":"/dashboard"},"timestamp":"2026-01-06T10:47:16.631Z"}
+{"level":"warn","message":{"event":"RATE_LIMIT_EXCEEDED","ip":"::1","path":"/dashboard"},"timestamp":"2026-01-06T10:47:16.632Z"}
+{"level":"warn","message":{"event":"RATE_LIMIT_EXCEEDED","ip":"::1","path":"/dashboard"},"timestamp":"2026-01-06T10:47:16.633Z"}
+{"level":"warn","message":{"event":"RATE_LIMIT_EXCEEDED","ip":"::1","path":"/dashboard"},"timestamp":"2026-01-06T10:47:16.635Z"}
+{"level":"warn","message":{"event":"RATE_LIMIT_EXCEEDED","ip":"::1","path":"/dashboard"},"timestamp":"2026-01-06T10:47:16.636Z"}
+{"level":"warn","message":{"event":"RATE_LIMIT_EXCEEDED","ip":"::1","path":"/dashboard"},"timestamp":"2026-01-06T10:47:16.638Z"}
+{"level":"warn","message":{"event":"RATE_LIMIT_EXCEEDED","ip":"::1","path":"/dashboard"},"timestamp":"2026-01-06T10:47:16.639Z"}
+{"level":"warn","message":{"event":"RATE_LIMIT_EXCEEDED","ip":"::1","path":"/dashboard"},"timestamp":"2026-01-06T10:47:16.641Z"}
+{"level":"warn","message":{"event":"RATE_LIMIT_EXCEEDED","ip":"::1","path":"/dashboard"},"timestamp":"2026-01-06T10:47:16.643Z"}
+{"level":"warn","message":{"event":"RATE_LIMIT_EXCEEDED","ip":"::1","path":"/dashboard"},"timestamp":"2026-01-06T10:47:16.644Z"}
+{"level":"warn","message":{"event":"RATE_LIMIT_EXCEEDED","ip":"::1","path":"/dashboard"},"timestamp":"2026-01-06T10:47:16.646Z"}
+{"level":"warn","message":{"event":"RATE_LIMIT_EXCEEDED","ip":"::1","path":"/dashboard"},"timestamp":"2026-01-06T10:47:16.648Z"}
+{"level":"warn","message":{"event":"RATE_LIMIT_EXCEEDED","ip":"::1","path":"/dashboard"},"timestamp":"2026-01-06T10:47:16.649Z"}
+{"level":"warn","message":{"event":"RATE_LIMIT_EXCEEDED","ip":"::1","path":"/dashboard"},"timestamp":"2026-01-06T10:47:16.651Z"}
+{"level":"warn","message":{"event":"RATE_LIMIT_EXCEEDED","ip":"::1","path":"/auth/login"},"timestamp":"2026-01-06T10:47:16.655Z"}
+{"level":"warn","message":{"event":"RATE_LIMIT_EXCEEDED","ip":"::1","path":"/auth/login"},"timestamp":"2026-01-06T10:47:16.657Z"}
+{"level":"warn","message":{"event":"RATE_LIMIT_EXCEEDED","ip":"::1","path":"/auth/login"},"timestamp":"2026-01-06T10:47:16.659Z"}
+{"level":"warn","message":{"event":"RATE_LIMIT_EXCEEDED","ip":"::1","path":"/auth/login"},"timestamp":"2026-01-06T10:47:16.660Z"}
+{"level":"warn","message":{"event":"RATE_LIMIT_EXCEEDED","ip":"::1","path":"/auth/login"},"timestamp":"2026-01-06T10:47:16.662Z"}
+{"level":"warn","message":{"event":"RATE_LIMIT_EXCEEDED","ip":"::1","path":"/auth/login"},"timestamp":"2026-01-06T10:47:16.663Z"}
+{"level":"warn","message":{"event":"RATE_LIMIT_EXCEEDED","ip":"::1","path":"/auth/login"},"timestamp":"2026-01-06T10:47:16.664Z"}
+{"level":"warn","message":{"event":"RATE_LIMIT_EXCEEDED","ip":"::1","path":"/auth/login"},"timestamp":"2026-01-06T10:47:16.666Z"}
+{"level":"warn","message":{"event":"RATE_LIMIT_EXCEEDED","ip":"::1","path":"/auth/login"},"timestamp":"2026-01-06T10:47:16.667Z"}
+{"level":"warn","message":{"event":"RATE_LIMIT_EXCEEDED","ip":"::1","path":"/auth/login"},"timestamp":"2026-01-06T10:47:16.669Z"}
+{"level":"warn","message":{"event":"RATE_LIMIT_EXCEEDED","ip":"::1","path":"/auth/login"},"timestamp":"2026-01-06T10:47:17.129Z"}
+{"level":"warn","message":{"event":"RATE_LIMIT_EXCEEDED","ip":"::1","path":"/auth/login"},"timestamp":"2026-01-06T10:47:17.348Z"}
+{"level":"warn","message":{"event":"RATE_LIMIT_EXCEEDED","ip":"::1","path":"/auth/login"},"timestamp":"2026-01-06T10:47:17.561Z"}
+{"level":"warn","message":{"event":"RATE_LIMIT_EXCEEDED","ip":"::1","path":"/auth/login"},"timestamp":"2026-01-06T10:47:17.776Z"}
+{"level":"warn","message":{"event":"RATE_LIMIT_EXCEEDED","ip":"::1","path":"/auth/login"},"timestamp":"2026-01-06T10:47:17.982Z"}
+{"level":"warn","message":{"event":"RATE_LIMIT_EXCEEDED","ip":"::1","path":"/auth/login"},"timestamp":"2026-01-06T10:47:18.197Z"}
+{"level":"warn","message":{"event":"RATE_LIMIT_EXCEEDED","ip":"::1","path":"/auth/login"},"timestamp":"2026-01-06T10:47:18.417Z"}
+{"level":"warn","message":{"event":"RATE_LIMIT_EXCEEDED","ip":"::1","path":"/auth/login"},"timestamp":"2026-01-06T10:47:18.637Z"}
+{"level":"warn","message":{"event":"RATE_LIMIT_EXCEEDED","ip":"::1","path":"/auth/login"},"timestamp":"2026-01-06T10:47:18.854Z"}
+{"level":"warn","message":{"event":"RATE_LIMIT_EXCEEDED","ip":"::1","path":"/auth/login"},"timestamp":"2026-01-06T10:47:19.072Z"}
+{"level":"warn","message":{"event":"RATE_LIMIT_EXCEEDED","ip":"::1","path":"/auth/login"},"timestamp":"2026-01-06T10:47:19.302Z"}
+{"level":"warn","message":{"event":"RATE_LIMIT_EXCEEDED","ip":"::1","path":"/"},"timestamp":"2026-01-06T10:47:19.767Z"}
+{"level":"info","message":"🚀 Application started on http://localhost:3000","timestamp":"2026-01-06T10:49:24.468Z"}
+{"level":"info","message":"🔒 Security features enabled:","timestamp":"2026-01-06T10:49:24.471Z"}
+{"level":"info","message":"   - Rate limiting: Active","timestamp":"2026-01-06T10:49:24.471Z"}
+{"level":"info","message":"   - CORS: Configured","timestamp":"2026-01-06T10:49:24.472Z"}
+{"level":"info","message":"   - Helmet: Enhanced CSP + HSTS","timestamp":"2026-01-06T10:49:24.472Z"}
+{"level":"info","message":"   - Login protection: 5 attempts per 15 min","timestamp":"2026-01-06T10:49:24.473Z"}

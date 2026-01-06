@@ -1,0 +1,39 @@
+{
+  "name": "node-auth-app",
+  "version": "1.0.0",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js",
+    "seed": "node database/seed.js",
+    "audit": "npm audit --audit-level=moderate",
+    "audit:fix": "npm audit fix",
+    "test:rate-limit": "node tests/test-rate-limit.js",
+    "test:sqli": "node tests/test-sql-injection.js",
+    "test:headers": "node tests/test-security-headers.js",
+    "test:all": "npm run test:rate-limit && npm run test:sqli && npm run test:headers",
+    "docker:build": "docker build -t secure-auth-app .",
+    "docker:scan": "docker scan secure-auth-app"
+  },
+  "dependencies": {
+    "bcrypt": "^6.0.0",
+    "better-sqlite3": "^12.5.0",
+    "body-parser": "^1.20.2",
+    "cookie-parser": "^1.4.7",
+    "cors": "^2.8.5",
+    "csurf": "^1.11.0",
+    "dotenv": "^17.2.3",
+    "ejs": "^3.1.9",
+    "express": "^4.18.2",
+    "express-ejs-layouts": "^2.5.1",
+    "express-rate-limit": "^8.2.1",
+    "express-session": "^1.17.3",
+    "helmet": "^8.1.0",
+    "jsonwebtoken": "^9.0.2",
+    "uuid": "^13.0.0",
+    "validator": "^13.15.23",
+    "winston": "^3.18.3"
+  },
+  "devDependencies": {
+    "axios": "^1.13.2"
+  }
+}
